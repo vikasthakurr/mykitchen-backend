@@ -1,27 +1,27 @@
 # mykitchen-backend
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
 
 ![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg?style=flat-square) 
 ![GitHub stars](https://img.shields.io/github/stars/vikasthakurr/mykitchen-backend?style=flat-square) 
 ![GitHub forks](https://img.shields.io/github/forks/vikasthakurr/mykitchen-backend?style=flat-square)
 
-## 📌 Overview
+## Overview
 
 Scalable RESTful backend service for a food delivery platform built with Express, MongoDB, and MVC architecture.
 
 **Tags:** `#nodejs` `#express` `#mongodb` `#mvc-architecture` `#rest-api` `#backend`
 
-## 🚀 Key Highlights & Concepts
+## Key Highlights & Concepts
 
 - **Clean Architecture:** Semantic structuring, modular components, and maintainable codebase.
 - **Responsive Design:** Fluid UX optimized across mobile, tablet, and desktop viewports.
 - **Modern Standards:** Built following the latest web development standards and best practices.
 
-## 🛠️ Getting Started
+## Getting Started
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (v16+ or v18+ recommended)
@@ -44,29 +44,27 @@ Scalable RESTful backend service for a food delivery platform built with Express
    npm run dev # or npm start
    ```
 
-## 📂 Repository Structure
+## Repository Structure
 ```text
 mykitchen-backend/
-├── .env.example
-├── .gitignore
-├── config
-├── controllers
-├── docs
-├── index.js
-├── middleware
-├── models
-├── package-lock.json
-├── package.json
-└── ... (8 more items)
+ .env.example
+ .gitignore
+ config
+ controllers
+ docs
+ index.js
+ middleware
+ models
+ package-lock.json
+ package.json
+ ... (8 more items)
 ```
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Vikas Thakur**  
 - **LinkedIn:** [@vikasthakurr](https://www.linkedin.com/in/vikasthakurr)  
 - **Twitter / X:** [@vikasthaakurr](https://twitter.com/vikasthaakurr)  
-- **GitHub:** [@vikasthakurr](https://github.com/vikasthakurr)  
-
-⭐ *If you find this repository helpful or educational, feel free to give it a star!*
+- **GitHub:** [@vikasthakurr](https://github.com/vikasthakurr)
